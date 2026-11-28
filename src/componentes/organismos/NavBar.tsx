@@ -36,6 +36,7 @@ function NavBar() {
             <NavLink className="nav-link" to="/retiro" onClick={cerrarMenu}>Cotizar retiro</NavLink>
             <NavLink className="nav-link" to="/contacto" onClick={cerrarMenu}>Contacto</NavLink>
             <NavLink className="nav-link" to="/login" onClick={cerrarMenu}>Iniciar sesión</NavLink>
+            <NavLink className="nav-link" to="/listarContactos" onClick={cerrarMenu}>Mensajes</NavLink>
           </div>
         </div>
       </div>

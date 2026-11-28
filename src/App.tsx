@@ -5,7 +5,8 @@ import NavBar from './componentes/organismos/NavBar'
 import { DetalleProducto } from './paginas/DetalleProducto'
 import Contacto from './paginas/Contacto'
 import Login from './paginas/Login'
-import Retiro from "./paginas/Retiro";
+import Retiro from './paginas/Retiro'
+import ListadoContactos from './paginas/ListadoContactos'
 import './App.css'
 
 function App() {
@@ -43,6 +44,11 @@ function App() {
         <Route
           path="/retiro"
           element={<Retiro />}
+        />
+
+        <Route
+            path="/listarContactos"
+            element={<ListadoContactos />}
         />
 
       </Routes>
